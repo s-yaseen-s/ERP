@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schema.tauri.app/config/2.0.0",
+  "productName": "ERP System",
+  "version": "0.1.0",
+  "identifier": "com.erp.system",
+  "build": {
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../frontend/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ERP System",
+        "width": 1280,
+        "height": 800
+      }
+    ]
+  }
+}
